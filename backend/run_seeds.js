@@ -22,7 +22,7 @@ async function runSeeds() {
         console.log('Tables truncated.');
 
         for (const script of scripts) {
-            const filePath = path.join(__dirname, script);
+            const filePath = path.join(__dirname, 'sql', script);
             console.log(`Reading ${script}...`);
             const sql = fs.readFileSync(filePath, 'utf8');
 
